@@ -1,0 +1,10 @@
+{
+  "source_pack": "/volume1/projects/data_packages_sellable/PACKAGES/data_products/sign_data_enterprise/buyer_samples/sample_pack_350_lifecycle_v1_0_FINAL",
+  "selection_strategy": {
+    "linked_deals_included_first": 49,
+    "additional_non_linked_deals_added": 26,
+    "total_deals": 75,
+    "target_total": 75,
+    "method": "all linked deals plus deterministic round-robin selection across non-linked pipeline groups"
+  }
+}

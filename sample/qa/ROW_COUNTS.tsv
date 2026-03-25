@@ -1,0 +1,4 @@
+path	rows
+tables/deals_sample_75.csv	75
+tables/tickets_sample_linked.csv	49
+tables/bridges/deal_ticket_bridge_v1.csv	49

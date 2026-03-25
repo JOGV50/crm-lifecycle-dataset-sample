@@ -1,0 +1,8 @@
+{
+  "bridge_rows": 49,
+  "deal_rows": 75,
+  "ticket_rows": 49,
+  "missing_deal_ids_in_deals_table": 0,
+  "missing_ticket_ids_in_tickets_table": 0,
+  "status": "ok"
+}
